@@ -24,8 +24,8 @@ function Hero() {
 
         <div className="hero__bottom">
           <p className="hero__bio">
-            I'm Saurabh — a product engineer with 6 years of experience turning
-            complex ideas into elegant, high-performance interfaces. Based in San Francisco.
+            I'm Saurabh — a Software Developer with 3+ years of experience turning
+            complex ideas into elegant, high-performance interfaces.
           </p>
           <div className="hero__ctas">
             <button className="btn btn--primary" onClick={() => scrollTo('work')}>
