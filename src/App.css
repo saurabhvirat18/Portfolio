@@ -1,0 +1,7 @@
+.app {
+  font-family: 'DM Sans', sans-serif;
+  background: #0C0C0A;
+  color: #E8E4DC;
+  min-height: 100vh;
+  overflow-x: hidden;
+}

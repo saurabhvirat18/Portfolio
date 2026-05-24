@@ -1,0 +1,30 @@
+.footer {
+  border-top: 1px solid #141412;
+  padding: 32px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #080806;
+}
+
+.footer__brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  color: #3A3A38;
+}
+
+.footer__copy {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #2A2A28;
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 24px;
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}

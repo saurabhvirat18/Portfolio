@@ -1,0 +1,110 @@
+.install-prompt {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #1A1A18;
+  border: 1px solid #2A2A28;
+  border-radius: 16px;
+  padding: 14px 18px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  min-width: 320px;
+  max-width: 480px;
+  animation: slideUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.install-prompt__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #C4A8FF;
+  color: #0C0C0A;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.install-prompt__text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.install-prompt__title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #E8E4DC;
+}
+
+.install-prompt__desc {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #5A5A50;
+}
+
+.install-prompt__actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.install-prompt__btn {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 100px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.install-prompt__btn--install {
+  background: #C4A8FF;
+  color: #0C0C0A;
+}
+
+.install-prompt__btn--install:hover {
+  background: #D4C0FF;
+}
+
+.install-prompt__btn--dismiss {
+  background: transparent;
+  color: #5A5A50;
+  padding: 8px 10px;
+  border: 1px solid #2A2A28;
+}
+
+.install-prompt__btn--dismiss:hover {
+  color: #9A9A8E;
+  border-color: #5A5A50;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+@media (max-width: 480px) {
+  .install-prompt {
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    transform: none;
+    min-width: unset;
+  }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+}
